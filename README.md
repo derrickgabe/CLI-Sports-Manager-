@@ -132,7 +132,3 @@ Open to suggestions and improvements. Feel free to fork, modify, and submit PRs!
  License
 MIT License. Free for educational use.git init
 
-git commit -m "first commit"
-git branch -M main
-git remote add origin git@github.com:derrickgabe/-Phase-3-Project.git
-git push -u origin main
